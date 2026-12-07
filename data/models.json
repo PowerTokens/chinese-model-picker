@@ -1,23 +1,23 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "currency": "USD",
   "unit": "per 1M tokens",
   "sources": {
     "model_list": {
       "url": "https://docs.powertokens.ai/llms.txt",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     "powertokens_prices": {
       "url": "https://powertokens.ai/pricing",
       "api": "https://powertokens.ai/api/model/pricing",
-      "checked": "2026-11-30"
+      "checked": "2026-12-07"
     },
     "capabilities": {
       "name": "models.dev",
       "url": "https://github.com/anomalyco/models.dev",
-      "commit": "9a64077046c89bae70ab28f4ecf59cab42785477",
-      "commit_date": "2026-11-30",
-      "checked": "2026-11-30"
+      "commit": "ebe5a056d118dbcdaf12045673f9861ae7ab4f57",
+      "commit_date": "2026-12-07",
+      "checked": "2026-12-07"
     }
   },
   "gaps": [
@@ -72,7 +72,7 @@
       "name": "GLM-4.7",
       "lab": "Zhipu AI / Z.ai",
       "family": "GLM",
-      "context": 204800,
+      "context": 202752,
       "max_output": 131072,
       "tool_call": null,
       "reasoning": null,
@@ -107,7 +107,7 @@
       "name": "GLM-4.7 Flash",
       "lab": "Zhipu AI / Z.ai",
       "family": "GLM",
-      "context": 200000,
+      "context": 202752,
       "max_output": 131072,
       "tool_call": null,
       "reasoning": null,
@@ -143,7 +143,7 @@
       "name": "GLM-5",
       "lab": "Zhipu AI / Z.ai",
       "family": "GLM",
-      "context": 204800,
+      "context": 202752,
       "max_output": 131072,
       "tool_call": null,
       "reasoning": null,
@@ -177,7 +177,7 @@
       "name": "GLM-5 Turbo",
       "lab": "Zhipu AI / Z.ai",
       "family": "GLM",
-      "context": 200000,
+      "context": 202752,
       "max_output": 131072,
       "tool_call": null,
       "reasoning": null,
@@ -213,7 +213,7 @@
       "name": "GLM-5.1",
       "lab": "Zhipu AI / Z.ai",
       "family": "GLM",
-      "context": 200000,
+      "context": 202752,
       "max_output": 131072,
       "tool_call": null,
       "reasoning": null,
@@ -508,7 +508,7 @@
       "lab": "MiniMax",
       "family": "MiniMax",
       "context": 1048576,
-      "max_output": 512000,
+      "max_output": 524288,
       "tool_call": null,
       "reasoning": null,
       "input_modalities": [
@@ -561,7 +561,7 @@
       "lab": "MiniMax",
       "family": "MiniMax",
       "context": 1000000,
-      "max_output": 512000,
+      "max_output": 524288,
       "tool_call": null,
       "reasoning": null,
       "input_modalities": [
